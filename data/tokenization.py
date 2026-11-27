@@ -22,7 +22,7 @@ def tokenizer_de(sentence):
 
 from collections import Counter
 
-special_tokens = ["<unk>", "<pad>", "<sos>", "eos"]
+special_tokens = ["<unk>", "<pad>", "<sos>", "<eos>"]
 
 def build_vocab(sentences, tokenizer, min_freq=2):
 
